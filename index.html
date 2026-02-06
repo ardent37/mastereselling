@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirigiendo...</title>
+    <script type="text/javascript">
+        // Definimos los dos enlaces de referido
+        const enlace1 = "https://oopbuy.com/register?inviteCode=GV09K2UKM";
+        const enlace2 = "https://oopbuy.com/register?inviteCode=CPE081W7R";
+
+        // Función para elegir aleatoriamente
+        function redirigir() {
+            // Math.random() genera un número entre 0 y 1.
+            // Si es menor a 0.5 (50% de probabilidad), vamos al enlace 1.
+            // Si es mayor a 0.5, vamos al enlace 2.
+            if (Math.random() < 0.5) {
+                window.location.href = enlace1;
+            } else {
+                window.location.href = enlace2;
+            }
+        }
+
+        // Ejecutar la redirección inmediatamente
+        window.onload = redirigir;
+    </script>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <p>Redirigiendo a OOPBuy...</p>
+</body>
+</html>
